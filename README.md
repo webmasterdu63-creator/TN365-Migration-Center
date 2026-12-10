@@ -13,3 +13,16 @@ Features planned:
 • Linux-to-Windows and Windows-to-Linux migration support
  
 Project status: Early concept (2027 roadmap).
+🚧 Project Status
+ 
+This repository contains the initial concept and research work for TN365 Migration Center.
+ 
+The objective is to create a simple migration assistant for users moving between Linux and Windows without losing their personal data.
+ 
+Current stage:
+✅ Repository created
+⬜ Functional prototype
+⬜ GUI interface
+⬜ Backup engine
+⬜ Restore engine
+⬜ First stable release
